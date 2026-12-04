@@ -3,27 +3,27 @@
     "project": "maple",
     "symbol": "USDC",
     "chain": "Ethereum",
-    "apy": 5.29,
-    "apy30d": 5.2,
-    "tvlM": 596.0,
+    "apy": 5.3,
+    "apy30d": 5.21,
+    "tvlM": 592.1,
     "url": "https://app.maple.finance/earn"
   },
   {
     "project": "aave-v3",
     "symbol": "USDC",
     "chain": "Ethereum",
-    "apy": 3.59,
-    "apy30d": 3.74,
-    "tvlM": 454.0,
+    "apy": 3.44,
+    "apy30d": 3.7,
+    "tvlM": 528.4,
     "url": "https://app.aave.com/markets/"
   },
   {
     "project": "aave-v3",
     "symbol": "USDT",
     "chain": "Ethereum",
-    "apy": 3.13,
-    "apy30d": 3.55,
-    "tvlM": 449.4,
+    "apy": 3.03,
+    "apy30d": 3.42,
+    "tvlM": 488.2,
     "url": "https://app.aave.com/markets/"
   },
   {
@@ -31,17 +31,17 @@
     "symbol": "USDT",
     "chain": "Ethereum",
     "apy": 4.25,
-    "apy30d": 4.17,
-    "tvlM": 373.2,
+    "apy30d": 4.18,
+    "tvlM": 414.6,
     "url": "https://spark.fi/savings"
   },
   {
     "project": "maple",
     "symbol": "USDT",
     "chain": "Ethereum",
-    "apy": 4.68,
-    "apy30d": 4.93,
-    "tvlM": 237.2,
+    "apy": 4.69,
+    "apy30d": 4.92,
+    "tvlM": 215.4,
     "url": "https://app.maple.finance/earn"
   },
   {
@@ -50,16 +50,16 @@
     "chain": "Ethereum",
     "apy": 3.8,
     "apy30d": 3.8,
-    "tvlM": 166.7,
+    "tvlM": 169.6,
     "url": "https://spark.fi/savings"
   },
   {
     "project": "fluid-lending",
     "symbol": "USDC",
     "chain": "Ethereum",
-    "apy": 6.25,
-    "apy30d": 6.79,
-    "tvlM": 141.3,
+    "apy": 6.09,
+    "apy30d": 6.85,
+    "tvlM": 139.8,
     "url": "https://fluid.instadapp.io/lending/"
   },
   {
@@ -68,115 +68,115 @@
     "chain": "Ethereum",
     "apy": 8.07,
     "apy30d": 8.07,
-    "tvlM": 138.7,
+    "tvlM": 139.0,
     "url": "https://defillama.com/protocol/pareto-credit"
   },
   {
     "project": "fluid-lending",
     "symbol": "USDT",
     "chain": "Ethereum",
-    "apy": 4.57,
+    "apy": 4.85,
     "apy30d": 6.42,
-    "tvlM": 119.4,
+    "tvlM": 118.9,
     "url": "https://fluid.instadapp.io/lending/"
+  },
+  {
+    "project": "sentora-curator",
+    "symbol": "USDC",
+    "chain": "Ethereum",
+    "apy": 7.49,
+    "apy30d": 7.51,
+    "tvlM": 116.4,
+    "url": "https://defillama.com/protocol/sentora-curator"
   },
   {
     "project": "midas-rwa",
     "symbol": "USDC",
     "chain": "Base",
     "apy": 6.54,
-    "apy30d": 7.22,
+    "apy30d": 7.19,
     "tvlM": 103.8,
     "url": "https://defillama.com/protocol/midas-rwa"
-  },
-  {
-    "project": "sentora-curator",
-    "symbol": "USDC",
-    "chain": "Ethereum",
-    "apy": 7.56,
-    "apy30d": 7.51,
-    "tvlM": 100.7,
-    "url": "https://defillama.com/protocol/sentora-curator"
   },
   {
     "project": "compound-v3",
     "symbol": "USDC",
     "chain": "Ethereum",
-    "apy": 2.55,
-    "apy30d": 3.29,
-    "tvlM": 98.0,
+    "apy": 2.65,
+    "apy30d": 3.27,
+    "tvlM": 90.0,
     "url": "https://app.compound.finance/"
   },
   {
     "project": "fluid-lending",
     "symbol": "USDC",
     "chain": "Arbitrum",
-    "apy": 6.08,
-    "apy30d": 4.93,
-    "tvlM": 59.5,
+    "apy": 5.73,
+    "apy30d": 4.99,
+    "tvlM": 59.8,
     "url": "https://fluid.instadapp.io/lending/"
-  },
-  {
-    "project": "curve-dex",
-    "symbol": "USDC-RLUSD",
-    "chain": "Ethereum",
-    "apy": 4.18,
-    "apy30d": 4.27,
-    "tvlM": 39.5,
-    "url": "https://curve.fi/#/ethereum/pools"
   },
   {
     "project": "fluid-lite",
     "symbol": "USDC",
     "chain": "Ethereum",
-    "apy": 7.76,
+    "apy": 7.6,
     "apy30d": 7.61,
-    "tvlM": 38.6,
+    "tvlM": 39.4,
     "url": "https://defillama.com/protocol/fluid-lite"
+  },
+  {
+    "project": "curve-dex",
+    "symbol": "USDC-RLUSD",
+    "chain": "Ethereum",
+    "apy": 5.68,
+    "apy30d": 4.25,
+    "tvlM": 31.8,
+    "url": "https://curve.fi/#/ethereum/pools"
   },
   {
     "project": "ember",
     "symbol": "USDC",
     "chain": "Ethereum",
-    "apy": 12.69,
-    "apy30d": 14.23,
-    "tvlM": 29.6,
+    "apy": 12.77,
+    "apy30d": 13.79,
+    "tvlM": 30.5,
     "url": "https://defillama.com/protocol/ember"
+  },
+  {
+    "project": "aave-v3",
+    "symbol": "USDC",
+    "chain": "Arbitrum",
+    "apy": 3.25,
+    "apy30d": 4.45,
+    "tvlM": 23.1,
+    "url": "https://app.aave.com/markets/"
   },
   {
     "project": "centrifuge-protocol",
     "symbol": "USDC",
     "chain": "Base",
-    "apy": 4.33,
-    "apy30d": 5.06,
+    "apy": 4.62,
+    "apy30d": 4.96,
     "tvlM": 22.8,
     "url": "https://defillama.com/protocol/centrifuge-protocol"
-  },
-  {
-    "project": "curve-dex",
-    "symbol": "PYUSD-USDC",
-    "chain": "Ethereum",
-    "apy": 2.2,
-    "apy30d": 1.85,
-    "tvlM": 21.6,
-    "url": "https://curve.fi/#/ethereum/pools"
   },
   {
     "project": "compound-v3",
     "symbol": "USDT",
     "chain": "Ethereum",
-    "apy": 3.09,
+    "apy": 3.06,
     "apy30d": 3.85,
-    "tvlM": 21.3,
+    "tvlM": 22.6,
     "url": "https://app.compound.finance/"
   },
   {
     "project": "morpho-blue",
     "symbol": "KPK-USDC-PRIME",
     "chain": "Ethereum",
-    "apy": 4.34,
-    "apy30d": 4.45,
-    "tvlM": 20.3,
+    "apy": 3.07,
+    "apy30d": 4.37,
+    "tvlM": 20.2,
     "url": "https://defillama.com/protocol/morpho-blue"
   },
   {
@@ -184,7 +184,7 @@
     "symbol": "USDC",
     "chain": "Ethereum",
     "apy": 18.3,
-    "apy30d": 22.27,
+    "apy30d": 22.95,
     "tvlM": 19.7,
     "url": "https://defillama.com/protocol/midas-rwa"
   },
@@ -192,10 +192,19 @@
     "project": "morpho-blue",
     "symbol": "KPK-USDC-YIELD",
     "chain": "Ethereum",
-    "apy": 6.43,
-    "apy30d": 6.74,
+    "apy": 6.61,
+    "apy30d": 6.73,
     "tvlM": 19.6,
     "url": "https://defillama.com/protocol/morpho-blue"
+  },
+  {
+    "project": "accountable",
+    "symbol": "USDC",
+    "chain": "Ethereum",
+    "apy": 12.12,
+    "apy30d": 12.12,
+    "tvlM": 18.1,
+    "url": "https://defillama.com/protocol/accountable"
   },
   {
     "project": "opentrade",
@@ -205,15 +214,6 @@
     "apy30d": 5.2,
     "tvlM": 18.0,
     "url": "https://defillama.com/protocol/opentrade"
-  },
-  {
-    "project": "accountable",
-    "symbol": "USDC",
-    "chain": "Ethereum",
-    "apy": 12.12,
-    "apy30d": 12.12,
-    "tvlM": 17.1,
-    "url": "https://defillama.com/protocol/accountable"
   },
   {
     "project": "opentrade",
@@ -228,17 +228,17 @@
     "project": "aave-v3",
     "symbol": "USDC",
     "chain": "Base",
-    "apy": 4.05,
-    "apy30d": 5.36,
-    "tvlM": 15.9,
+    "apy": 4.01,
+    "apy30d": 5.23,
+    "tvlM": 16.7,
     "url": "https://app.aave.com/markets/"
   },
   {
     "project": "centrifuge-protocol",
     "symbol": "USDC",
     "chain": "Ethereum",
-    "apy": 4.32,
-    "apy30d": 5.04,
+    "apy": 4.62,
+    "apy30d": 4.94,
     "tvlM": 15.9,
     "url": "https://defillama.com/protocol/centrifuge-protocol"
   },
@@ -246,27 +246,27 @@
     "project": "sparklend",
     "symbol": "USDT",
     "chain": "Ethereum",
-    "apy": 3.81,
-    "apy30d": 3.83,
+    "apy": 3.73,
+    "apy30d": 3.84,
     "tvlM": 15.0,
     "url": "https://app.spark.fi/markets/"
+  },
+  {
+    "project": "convex-finance",
+    "symbol": "USDC-RLUSD",
+    "chain": "Ethereum",
+    "apy": 4.46,
+    "apy30d": 4.23,
+    "tvlM": 13.2,
+    "url": "https://www.convexfinance.com/stake"
   },
   {
     "project": "yearn-finance",
     "symbol": "USDC",
     "chain": "Ethereum",
-    "apy": 7.36,
-    "apy30d": 6.74,
-    "tvlM": 12.6,
+    "apy": 7.42,
+    "apy30d": 6.76,
+    "tvlM": 12.5,
     "url": "https://yearn.fi/"
-  },
-  {
-    "project": "aave-v4",
-    "symbol": "USDC",
-    "chain": "Ethereum",
-    "apy": 5.55,
-    "apy30d": 5.48,
-    "tvlM": 11.5,
-    "url": "https://defillama.com/protocol/aave-v4"
   }
 ]
